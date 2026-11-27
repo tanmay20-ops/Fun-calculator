@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#171923">
+
+  <title>Fun Calculator</title>
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <main class="calculator">
+
+    <header class="app-header">
+      <h1>Fun Calculator</h1>
+      <span>v1.0</span>
+    </header>
+
+    <section class="display">
+      <p id="history">Ready to calculate</p>
+      <output id="result">0</output>
+    </section>
+
+    <label class="troll-toggle">
+      <input type="checkbox" id="trollMode">
+      <span>Activate troll mode</span>
+    </label>
+
+    <section class="buttons">
+
+      <button data-action="clear" class="special">AC</button>
+      <button data-action="delete" class="special">DEL</button>
+      <button data-value="%" class="special">%</button>
+      <button data-value="/" class="operator">÷</button>
+
+      <button data-value="7">7</button>
+      <button data-value="8">8</button>
+      <button data-value="9">9</button>
+      <button data-value="*" class="operator">×</button>
+
+      <button data-value="4">4</button>
+      <button data-value="5">5</button>
+      <button data-value="6">6</button>
+      <button data-value="-" class="operator">−</button>
+
+      <button data-value="1">1</button>
+      <button data-value="2">2</button>
+      <button data-value="3">3</button>
+      <button data-value="+" class="operator">+</button>
+
+      <button data-value="0" class="zero">0</button>
+      <button data-value=".">.</button>
+      <button data-action="calculate" class="equals">=</button>
+
+    </section>
+
+    <p class="footer-text">
+      Real math. Questionable honesty.
+    </p>
+
+  </main>
+</body>
+</html>
